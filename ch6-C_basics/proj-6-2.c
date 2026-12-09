@@ -15,6 +15,18 @@
 // and copy the remainder into n. Then repeat the process, starting with testing whether n is 0.
 
 void main() {
+  int m, n, remainder;
+
+  printf("Enter two numbers: ");
+  scanf(%d%d, &m, &n);
+
+  while (n != 0) {
+    remainder = m % n;
+    m = n;
+    n = remainder;
+  }
+
+  printf("\nThe GCD is: %g\n, m);
 
 }
 
