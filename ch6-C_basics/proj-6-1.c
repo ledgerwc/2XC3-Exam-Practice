@@ -8,6 +8,19 @@
 // number, the program must display the largest nonnegative number entered
 
 void main() {
+  double n, largest = 0.00;
 
+  printf("Enter a number: ");
+  scanf(%lf, &n);
+
+  while (n > 0) {
+    if (n > largest)
+      n = largest
+    printf("Enter a number: ");
+    scanf(%lf, &n);
+  }
+
+  printf("\nThe largest number entered was %g, largest\n");
+  
 }
 
